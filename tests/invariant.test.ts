@@ -1,4 +1,3 @@
-import { expectType } from "ts-expect";
 import { describe, expect, test } from "vitest";
 import { invariant } from "../src/utils/invariant.js";
 
@@ -28,9 +27,8 @@ describe("invariant", () => {
   });
 
   test("narrows types for truthy values", () => {
-    const value: string | undefined = "value";
+    const value = ["value"].at(0);
     invariant(value);
-    expectType<string>(value);
-    expect(value).toBe("value");
+    expect(value satisfies string).toBe("value");
   });
 });

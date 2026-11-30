@@ -1,12 +1,10 @@
-import { expectType } from "ts-expect";
 import { describe, expect, test } from "vitest";
 import { s } from "../src/utils/strings.js";
 
 describe("s template literal tag", () => {
   test("converts primitives to strings", () => {
     const result = s`Value: ${123}`;
-    expect(result).toBe("Value: 123");
-    expectType<string>(result);
+    expect(result satisfies string).toBe("Value: 123");
   });
 
   test("correctly handles multiple values", () => {

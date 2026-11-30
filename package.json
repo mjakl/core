@@ -33,7 +33,7 @@
     "prettier-plugin-tailwindcss": "0.8.1"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
+    "@types/node": "^24.19.4",
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitest/coverage-v8": "^4.1.10",
     "husky": "^9.1.7",
